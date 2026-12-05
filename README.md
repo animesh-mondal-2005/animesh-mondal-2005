@@ -15,7 +15,7 @@
 
 ### 🚀 About Me
 
-- 🎓 7th Semester B.Tech student in Computer Science @ VIT Chennai
+- 🎓 8th Semester B.Tech student in Computer Science @ VIT Chennai
 - 🔥 Learning Machine Learning & preparing for placements
 - 🤖 Interested in AI, ML & real-world problem solving
 - 🖥️ Familiar with Python, C, C++, Java, HTML, CSS, JavaScript
